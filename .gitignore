@@ -1,0 +1,22 @@
+# Environment / secrets
+.env
+.env.*
+
+# Database config yang berisi credential
+includes/database.php
+
+# User uploads
+uploads/
+
+# Logs
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+vendor/
