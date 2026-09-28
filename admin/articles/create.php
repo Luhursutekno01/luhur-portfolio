@@ -269,25 +269,21 @@ $categories = $stmt->fetchAll(PDO::FETCH_ASSOC);
                             Isi Artikel
                         </label>
 
-                        <div class="rounded-2xl overflow-hidden border border-slate-200 bg-white">
+                            <div class="rounded-2xl overflow-hidden border border-slate-200 bg-white
+                                        [&_.ql-container]:h-[400px]
+                                        [&_.ql-editor]:h-full
+                                        [&_.ql-editor]:overflow-y-auto">
 
-                            <div
-                                id="articleEditor"
-                                class="min-h-[400px] text-slate-700"
-                            ></div>
+                                <div id="articleEditor" class="text-slate-700"></div>
 
-                            <textarea
-                                name="content"
-                                id="articleContent"
-                                class="hidden"
-                            ></textarea>
+                                <textarea name="content" id="articleContent" class="hidden"></textarea>
+                            </div>
 
+                            <p class="mt-2 text-xs text-slate-400">
+                                Gunakan toolbar untuk membuat heading, paragraf, list,
+                                link, kode, dan format lainnya.
+                            </p>
                         </div>
-
-                        <p class="mt-2 text-xs text-slate-400">
-                            Gunakan toolbar untuk membuat heading, paragraf, list,
-                            link, kode, dan format lainnya.
-                        </p>
 
                     </div>
 
